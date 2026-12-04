@@ -1,0 +1,23 @@
+{
+  "title": "The Layers of AI Systems",
+  "upload_type": "poster",
+  "version": "1.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Rebhorn, Daniel",
+      "affiliation": "Independent",
+      "orcid": "0009-0006-9286-240X"
+    }
+  ],
+  "description": "<p>A map of 40+ building blocks of modern AI systems in seven layers (Infrastructure, Models, Context, Harness, Loop, Multi-Agent, Applications), built around the formula <strong>Agent = Loop(Model + Harness)</strong>. Read from the bottom up: each layer exists because the one below hits a limit.</p><p>The map also contains an engineering staircase (Prompt, Context, Harness, Loop and Graph Engineering), levels of intelligence (model, individual, system), deep dives on memory, skill lifecycle, tokens, optimisation and self-improvement, risks and guardrails, and cross-layer topics such as protocols, gateways, identity and access, governance and observability.</p>",
+  "keywords": [
+    "AI agents",
+    "agentic AI",
+    "agent harness",
+    "context engineering",
+    "LLM architecture",
+    "multi-agent systems"
+  ]
+}
