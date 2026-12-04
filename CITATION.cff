@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or adapt this map, please cite it as below."
+type: dataset
+title: "The Layers of AI Systems"
+abstract: "A map of 40+ building blocks of modern AI systems in seven layers (Infrastructure, Models, Context, Harness, Loop, Multi-Agent, Applications), built around the formula Agent = Loop(Model + Harness). Includes an engineering staircase, levels of intelligence, deep dives on memory, skills, tokens, self-improvement and risks, and cross-layer topics such as protocols, gateways and governance."
+authors:
+  - family-names: Rebhorn
+    given-names: Daniel
+    orcid: "https://orcid.org/0009-0006-9286-240X"
+version: "1.0"
+date-released: 2026-11-26
+license: CC-BY-4.0
+repository-code: "https://github.com/GITHUB_USER/layers-of-ai-systems"
+keywords:
+  - AI agents
+  - agentic AI
+  - agent harness
+  - context engineering
+  - LLM architecture
+  - multi-agent systems
