@@ -1,4 +1,5 @@
 # The Layers of AI Systems
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24821184.svg)](https://doi.org/10.5281/zenodo.24821184)
 
 **Agent = Loop(Model + Harness)**
 
